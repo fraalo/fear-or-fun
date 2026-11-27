@@ -1,0 +1,9 @@
+# Data (CASE dataset is not redistributed)
+data/
+*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
